@@ -5,6 +5,7 @@ export default defineConfig({
     plugins: [
         laravel({
             input: [
+                'resources/css/signin.css',
                 'resources/sass/app.scss',
                 'resources/js/app.js',
             ],
