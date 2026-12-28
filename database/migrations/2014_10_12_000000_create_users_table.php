@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('name',100);
             $table->string('email')->unique();
             $table->string('password');
-            $table->tinyInteger('lockd_flg')->default(0);
+            $table->tinyInteger('locked_flg')->default(0);
             $table->integer('error_count')->unsigned()->default(0);
             $table->timestamps();
         });
